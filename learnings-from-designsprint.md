@@ -1,7 +1,7 @@
 # DesignSprintプロジェクトからの学び
 
 > 参照元: `/Users/miyakehayato/Desktop/ui-ux-training/`
-> GitHub: https://github.com/hayatomiyake-arch/designsprint
+> GitHub: https://github.com/forest8810/designsprint
 > 本番: https://designsprint.pages.dev
 
 ---
